@@ -1,3 +1,15 @@
+# Version 3.47 -> CRAN
+#### (Committed 2026-09-25)
+
+### Modified functions:
+
+* varImp
+    - fix bugs when horiz = TRUE
+
+* predPlot, predDensity, varImp
+    - semi-transparent legend background, in case of overlap
+
+
 # Version 3.46 -> CRAN
 #### (Committed 2026-08-04)
 

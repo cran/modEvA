@@ -38,13 +38,11 @@ The metrics implemented in this function are based on the confusion (or continge
 
 The threshold value can be chosen according to a number of criteria (see e.g. Liu et al. 2005, 2013; Jimenez-Valverde & Lobo 2007; Nenzen & Araujo 2011). You can choose a fixed numeric value, or set 'thresh' to "preval" (species' prevalence or proportion of presences \bold{in the data input to this function}), or calculate optimal threshold values according to different criteria with the \code{\link{getThreshold}} function (see also \code{\link{optiThresh}} and \code{\link{optiPair}}). If you are using "environmental favourability" as input 'pred' data (Real et al. 2006; see 'Fav' function in R package \pkg{fuzzySim}), then the 0.5 threshold equates to using training prevalence in presence probability as given by logistic regression (GLM with binomial error distribution and logit link function).
 
-While most of these threshold-based measures range from 0 to 1, some of them (such as kappa, TSS, ORSS and SEDI) may range from -1 to 1 (Allouche et al. 2006), so their raw scores are not directly comparable. 'threshMeasures' includes an option (used by default) to standardize these measures to the [0, 1] scale (Barbosa 2015) using the \code{\link{standard01}} function, so that you obtain the standardized versions skappa, sTSS, sORSS and sSEDI.
-
-Note that, in other disciplines such as meteorology and medicine, the TSS is also termed Hanssen and Kuipers discriminant (HKD), Peirce's skill score (PSS), or Youden's J (Youden, 1950; WWRP/WGNE Joint Working Group on Forecast Verification Research, 2017).
+While most of these threshold-based measures range from 0 to 1, some of them (such as kappa, TSS, ORSS and SEDI) may range from -1 to 1 (Allouche et al. 2006), so their raw scores are not directly comparable. 'threshMeasures' includes an option (used by default) to standardize these measures to the [0, 1] scale (Barbosa 2015) using the \code{\link{standard01}} function, producing the standardized versions skappa, sTSS, sORSS and sSEDI.
 
 This function can also be used to calculate the agreement between different presence-absence (or other types of binary) data, as e.g. Barbosa et al. (2012) did for comparing mammal distribution data from atlas and range maps. Notice, however, that some of these measures, such as TSS or NMI, are not symmetrical (obs vs. pred is different from pred vs. obs).
 
-Note that most of these metrics are correlated with the species' prevalence (proportion of presences) in the modelled sample, so they can over-inflate the perception of model accuracy for restricted species (as does the \code{\link{AUC}} of the ROC curve). This is the case even for metrics initially alleged to be prevalence-independent, such as TSS (Allouche et al. 2006), as was later shown for real-world data (e.g. Somodi et al. 2017). See \code{\link{similarity}} for alternative, less prevalence-dependent metrics.
+Note that most of these metrics correlate with the species' prevalence (proportion of presences) in the modelled sample, so they can over-inflate the perception of model accuracy for restricted species (as does the \code{\link{AUC}} of the ROC curve). This is the case even for metrics initially alleged to be prevalence-independent, such as TSS (Allouche et al. 2006), as was later shown for real-world data (e.g. Somodi et al. 2017). See \code{\link{similarity}} for alternative, less prevalence-dependent metrics.
 }
 \value{
 If 'simplif=TRUE', the output is a numeric matrix with the name and value of each measure. If 'simplif=FALSE' (the default), the ouptut is a list with the following components:
@@ -69,7 +67,7 @@ If 'simplif=TRUE', the output is a numeric matrix with the name and value of eac
       \item{PPI: Potential Presence Increment (Barbosa et al., 2013)}
       \item{PAI: Potential Absence Increment (Barbosa et al., 2013)}
       \item{kappa: Cohen's kappa, optionally standardized to 'skappa' to fit the [0, 1] scale}
-      \item{TSS: True Skill Statistic (Allouche et al. 2006), optionally standardized to 'sTSS' to fit the [0, 1] scale}
+      \item{TSS: True Skill Statistic (Allouche et al., 2006), optionally standardized to 'sTSS' to fit the [0, 1] scale. In meteorology and medicine, the TSS is also termed Hanssen and Kuipers Discriminant (HKD), Peirce's Skill Score (PSS; Peirce, 1884), Youden's index or Youden's J statistic (Youden, 1950; WWRP/WGNE Joint Working Group on Forecast Verification Research, 2017).}
       \item{NMI: Normalized Mutual Information (Forbes, 1995)}
       \item{F1score: harmonic mean of precision and recall}
       \item{ORSS: Odds Ratio Skill Score (Wunderlich et al., 2019), optionally standardized to 'sORSS' to fit the [0, 1] scale}
@@ -104,6 +102,8 @@ Liu C., White M. & Newell G. (2013) Selecting thresholds for the prediction of s
 
 Nenzen H.K. & Araujo M.B. (2011) Choice of threshold alters projections of species range shifts under climate change. Ecological Modelling 222: 3346-3354
 
+Peirce, C.S. (1884) The numerical measure of the success of predictions. Science 4(93): 453-454. doi:10.1126/science.ns-4.93.453.b
+
 Real R., Barbosa A.M. & Vargas J.M. (2006) Obtaining environmental favourability functions from logistic regression. Environmental and Ecological Statistics 13: 237-245
 
 Somodi I., Lepesi N., Botta-Dukat Z. (2017) Prevalence dependence in model goodness measures with special emphasis on true skill statistics. Ecology and Evolution, 7(3):863-872. doi: 10.1002/ece3.2654
@@ -112,7 +112,7 @@ WWRP/WGNE Joint Working Group on Forecast Verification Research (2017). Forecast
 
 Wunderlich R.F., Lin Y.-P., Anthony J., Petway J.R. (2019) Two alternative evaluation metrics to replace the true skill statistic in the assessment of species distribution models. Nature Conservation 35: 97-116
 
-Youden, W.J. (1950) Index for rating diagnostic tests. Cancer. 3: 32-35
+Youden, W.J. (1950) Index for rating diagnostic tests. Cancer 3: 32-35 doi:10.1002/1097-0142(1950)3:1<32::aid-cncr2820030106>3.0.co;2-3. PMID 15405679
 }
 \author{
 A. Marcia Barbosa

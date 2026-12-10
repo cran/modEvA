@@ -1,6 +1,6 @@
-cf880b9b74a9043ed524ef4153b5ec8a *DESCRIPTION
+ae24f1e0f430e9b4aa651e65c319e241 *DESCRIPTION
 71e61cb63afbbbd1c2a677a580d90c3a *NAMESPACE
-c39e4124ff2af38f72c72b471181312d *NEWS.md
+0846a171db4aba4f391e7598c8c3a2ff *NEWS.md
 cebff2492f656424987118bc4f256f87 *R/AUC.R
 5308b83cd2d8890e97229ac74fb3a1e9 *R/Boyce.R
 9d1695fe072b19cda845f8386d8d34e9 *R/Dsquared.R
@@ -27,15 +27,15 @@ db386df2fd715b6326a485e90fe7dc33 *R/getThreshold.R
 e0a0c9a5db94119b29fe1edfd6283c7d *R/mod2obspred.R
 4f8ee6e3bb81e891cea88df26cd387bd *R/modEvA-internal.R
 59d522f0c728d9636c118a74be949990 *R/modEvAmethods.R
-ac44a10057f632d83c19e7edaaa8d9a8 *R/multModEv.R
+b24eedeab917348fb339f7097c8b6f1b *R/multModEv.R
 28a71be67cfb80774397299691a76f3a *R/optiPair.R
 c94a1ffe095f843d7a9c1d1e8a83c050 *R/optiThresh.R
 b50d9060070460fa85337934875d6400 *R/plotCoeffs.R
-781cb2ddb5450038508478621c3a7567 *R/plotGLM.R
+44bed4069f81655f7aa05715276cee69 *R/plotGLM.R
 d57aa01f213aa1856bdf8c6d96daf4aa *R/poMeasures.R
 201c7554508f20c2ade2ff8c3d9ef312 *R/predDensity.R
 c8eb8e28ef540f65e0d9edbc789029cf *R/predPlot.R
-348f1677e787fab1f22dea81ccaf4477 *R/prevalence.R
+9c03a2df72f0884148dd441ed836b338 *R/prevalence.R
 8abec8c16cd0543062d85c4631032b23 *R/pseudoRsq.R
 0692df47590552b3a6bb549989174442 *R/ptsrast2obspred.R
 e7be6628f9a800be3842dad753f67f92 *R/quantReclass.R
@@ -46,7 +46,7 @@ e7be6628f9a800be3842dad753f67f92 *R/quantReclass.R
 f7534b004877af59aa7b2e4762e2e645 *R/varImp.R
 2f63c3480fc137415062d4aa55fce25b *R/varPart.R
 127221efc10e7c860585f2744e2a68e0 *data/rotif.mods.rda
-e0d5eac6d0872bd71c068970acb1c5d9 *inst/CITATION
+8db99706512dd86a67bcc2fb0b5b5585 *inst/CITATION
 6f296e4f2a5e743dcf520d4bd074ea10 *man/AUC.Rd
 305038ef515ca46007199eae5fbcbe56 *man/Boyce.Rd
 346a1b222865923b4e1b32fb9f880fb6 *man/Dsquared.Rd
@@ -71,7 +71,7 @@ ff673585f34b3c7c5a35738d4d7a89ee *man/evenness.Rd
 7e6df17757238214b5eff9bf3db6ab90 *man/logLike.Rd
 fc0a647f78f5fb89b498cb279acfbb06 *man/lollipop.Rd
 6c9c038032550f2626b590617b1e4fdd *man/mod2obspred.Rd
-988c143f7a5fc1b5a139a8d589060a6e *man/modEvA-package.Rd
+461568ec21470a4779a8c00feb6ca47e *man/modEvA-package.Rd
 0d5d1c8d6d524721f35322e6375a3f8f *man/modEvAmethods.Rd
 f689fea092872cf9f63466ca423c79cf *man/multModEv.Rd
 cbfa8cde51fadbddf9cb889f8399d719 *man/optiPair.Rd
@@ -89,6 +89,6 @@ c51c8d9968e4e9be4e9ec48d94614ddf *man/range01.Rd
 5a0bd4b5241f7c81bd315d0ad70b073b *man/rotif.mods.Rd
 cc6646964bf1e471d75da99b9f0cdb7c *man/similarity.Rd
 740bf479d111eb37e0a4294b021a9ddb *man/standard01.Rd
-0cd3fa370a8da84ebe703870d63bcb7c *man/threshMeasures.Rd
+0b799aa2a73e43f3359a7475332d77dd *man/threshMeasures.Rd
 f6a2c191ddb7d2fea268c8f382979dd9 *man/varImp.Rd
 2aa048c62aa01fbbcd582366d3aaf7d9 *man/varPart.Rd
